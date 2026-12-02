@@ -1,68 +1,63 @@
-# Amarta Chowdhury 🧬
+# Amarta Chowdhury
 
-**Biochemistry & Molecular Biology | Multi-Omics Bioinformatics | Structural & Evolutionary Biology**
+**Biochemistry & Molecular Biology, SUST** · Bioinformatics & Computational Biology · Dry lab &
+Wet lab · Open, reproducible tools
 
-> *"Biology rarely gives simple answers. That's what makes the questions interesting."*
+Sylhet, Bangladesh
 
-I work at the intersection of **molecular biology, computational science, and data-driven research**, exploring how biological systems evolve, function, and change in disease.
-
-My interests span **multi-omics analysis, disease-associated molecular mechanisms, structural dynamics, and evolutionary genomics**, with an emphasis on reproducible computational workflows.
-
-
-> [!TIP]
-> **A statistically significant p-value is a starting point, not a biological explanation.**
+I build free, open tools and step-by-step guides that make biological data analysis easier to run
+and easier to check. The lab is as much a part of my work as the computer.
 
 ---
 
-## Research Areas & Analytical Methods
+## Projects
 
-| Research Area | Methods & Technologies |
+### 🔬 [HubLens](https://github.com/codingGrassLab/hublens) — hub genes from a STRING network, in your browser
+
+Upload a STRING export and get a ranked hub-gene table, a network figure and a consensus across
+the methods you choose. Eighteen centrality measures run on your own machine through Pyodide and
+webR, so nothing is uploaded. Each result records the engine versions behind it, the random seed
+is fixed and printed, and tied genes are reported rather than quietly cut.
+
+**[Open the tool](https://codinggrasslab.github.io/hublens/)** · TypeScript · Python · R · MIT ·
+[`10.5281/zenodo.24572855`](https://doi.org/10.5281/zenodo.24572855)
+
+### 📘 [Reads to Results](https://github.com/codingGrassLab/reads-to-results) — learn RNA-seq on one real experiment
+
+A free course that goes from raw reads to differential expression and pathways on a single real
+dataset, with Salmon, tximport and DESeq2 — the commands that actually run, and the mistakes that
+actually happen.
+
+**[Read it](https://codinggrasslab.github.io/reads-to-results/)** · MDX · MIT
+
+### 📊 [GSE251911 RNA-seq reanalysis](https://github.com/codingGrassLab/GSE251911-RNAseq-Analysis)
+
+A public GEO dataset reanalysed end to end: size-factor normalisation, a paired differential
+expression design in DESeq2, and GO Biological Process enrichment with clusterProfiler.
+
+R · reproducible from the scripts in the repository
+
+---
+
+## Dry lab
+
+| | |
 |---|---|
-| **Transcriptomics & Single-Cell Analysis** | Bulk RNA-seq, microarrays, GEO/TCGA, differential expression (DESeq2, limma), scRNA-seq clustering, batch integration and trajectory analysis (Seurat, Harmony) |
-| **Epigenomics & Chromatin Biology** | ATAC-seq, ChIP-seq, peak calling (MACS2), differential binding (DiffBind), motif enrichment (HOMER, MEME), chromatin accessibility and transcriptomic integration |
-| **Proteomics & Systems Biology** | Mass-spectrometry proteomics, differential protein abundance, gene co-expression networks (WGCNA), PPI analysis (STRING, Cytoscape, CytoHubba, CytoNCA) |
-| **Immunoinformatics** | Immune-cell composition estimation and deconvolution (CIBERSORTx, xCell), disease-associated immune signatures |
-| **Structural Bioinformatics** | Protein structure analysis, molecular docking (AutoDock Vina), protein–ligand interactions, molecular dynamics (GROMACS), RMSD, RMSF, Rg, SASA and MM-PBSA |
-| **Evolutionary & Comparative Genomics** | Sequence alignment (MAFFT, MUSCLE), phylogenetics (IQ-TREE, MEGA), selection pressure analysis (dN/dS), SNP and variant analysis |
-| **Machine Learning & Bio-Automation** | Machine Learning Models, biomarker feature selection, Python/Bash pipelines and high-throughput primer design |
+| **Languages** | Python · R · Bash |
+| **Transcriptomics** | Salmon · tximport · DESeq2 · limma · clusterProfiler · GEO and TCGA data |
+| **Networks & systems biology** | NetworkX · igraph · STRING · Cytoscape · WGCNA |
+| **Machine learning** | scikit-learn · feature selection · model evaluation |
+| **Data & figures** | pandas · NumPy · SciPy · tidyverse · ggplot2 · ComplexHeatmap · matplotlib |
+| **Reproducibility** | Linux · conda · Git · Jupyter |
 
-## Technical Stack
+## Wet lab
 
-| Category | Tools & Technologies |
-|---|---|
-| **Programming** | Python · R · Bash |
-| **Data Analysis & Statistics** | Pandas · NumPy · SciPy · Scikit-learn · Bioconductor · Tidyverse |
-| **Transcriptomics & Epigenomics** | DESeq2 · limma · Seurat · Harmony · MACS2 · DiffBind · HOMER · MEME · ChIPseeker |
-| **Proteomics & Networks** | WGCNA · STRING · Cytoscape · CytoHubba · CytoNCA · CIBERSORTx · xCell |
-| **Structural Biology & MD** | GROMACS · AutoDock Vina · PyMOL · Discovery Studio |
-| **Sequence & Evolutionary Analysis** | BLAST+ · MAFFT · MUSCLE · IQ-TREE · MEGA · primer3-py |
-| **Visualization & Reporting** | ggplot2 · pheatmap · ComplexHeatmap · EnhancedVolcano · Jupyter |
-| **Computing & Reproducibility** | Linux · Conda · Git |
+DNA and RNA extraction · PCR and qPCR · gel electrophoresis · cell and microbial culture ·
+Western blotting · ELISA · protein purification · SDS-PAGE
+
+Bench work is why I read a dataset the way I do: I know how the sample was handled before it
+became a count matrix, and where it can go wrong.
 
 ---
 
-## Research Projects & Pipelines
-
-*Selected independent computational research projects and workflows being prepared for public release.*
-
-| Project | Scope |
-|---|---|
-| **Multi-Omics & Disease Biomarkers** | Transcriptomic integration, differential expression, network biology and immune signatures |
-| **Single-Cell & Epigenomic Analysis** | scRNA-seq workflows, ATAC-seq/ChIP-seq analysis and gene-regulatory interpretation |
-| **Structure-Based Drug Discovery** | Virtual screening, molecular docking, GPU-accelerated molecular dynamics and trajectory analysis |
-| **Evolutionary Genomics** | Sequence evolution, phylogenetic reconstruction and selection-pressure analysis |
-| **SNP & Primer Automation** | Python-based variant processing and high-throughput primer-design workflows |
-
-Repositories will include datasets, methodologies, documented code, results, and analytical limitations as individual projects are finalized.
-
----
-
-## Research Direction
-
-My research interests center on developing and applying **computational and quantitative approaches** to explore complex questions in molecular biology, genomics, and human disease.
-
-I am particularly interested in integrating **multi-omics data, bioinformatics, and machine learning** to uncover meaningful biological patterns and mechanisms. My broader interests encompass **computational genomics, protein science, structural bioinformatics, and biomedical AI**, with an emphasis on reproducible research and biologically interpretable discoveries.
-
----
-
-*Still asking questions, testing hypotheses, and occasionally convincing Python to cooperate.*
+*Still asking questions, testing hypotheses, and occasionally convincing R to cooperate.*
