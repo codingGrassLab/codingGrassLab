@@ -1,9 +1,6 @@
 # Amarta Chowdhury
 
-**Biochemistry & Molecular Biology, SUST** · Bioinformatics & Computational Biology · Dry lab &
-Wet lab · Open, reproducible tools
-
-Sylhet, Bangladesh
+**Biochemistry & Molecular Biology, SUST** · Sylhet, Bangladesh
 
 I build free, open tools and step-by-step guides that make biological data analysis easier to run
 and easier to check. The lab is as much a part of my work as the computer.
