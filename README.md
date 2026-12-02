@@ -1,6 +1,8 @@
 # Amarta Chowdhury
 
-**Biochemistry & Molecular Biology, SUST** · Sylhet, Bangladesh
+**Biochemistry & Molecular Biology**
+
+Shahjalal University of Science and Technology · Sylhet, Bangladesh
 
 ---
 
