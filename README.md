@@ -31,6 +31,10 @@ expression design in DESeq2, and GO Biological Process enrichment with clusterPr
 
 R · reproducible from the scripts in the repository
 
+### 🧠 A deep-learning project — in progress
+
+Currently building one. The repository goes up when there are results worth checking.
+
 ---
 
 ## Dry lab
