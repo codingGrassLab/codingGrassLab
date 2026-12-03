@@ -41,7 +41,7 @@ Currently building one. The repository goes up when there are results worth chec
 
 ## Dry lab
 
-**Languages** — Python, R, Bash
+**Languages** — Python, R, Bash scripting
 
 **Omics** — RNA-seq, ATAC-seq, ChIP-seq and single-cell workflows, from raw reads through
 alignment and variant calling to differential expression and pathway enrichment
@@ -50,9 +50,9 @@ alignment and variant calling to differential expression and pathway enrichment
 
 **Structure** — virtual screening, docking, molecular dynamics and binding free energy
 
-**Machine learning** — feature selection and model evaluation
+**Machine learning** — classification and regression on omics data, cross-validation, deep learning
 
-**Reproducibility** — Linux, conda, Git, recorded versions and fixed seeds
+**Reproducibility** — Linux, conda, Git
 
 ## Wet lab
 
