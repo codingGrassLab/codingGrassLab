@@ -45,6 +45,8 @@ Currently building one. The repository goes up when there are results worth chec
 |---|---|
 | **Languages** | Python · R · Bash |
 | **Transcriptomics** | Salmon · tximport · DESeq2 · limma · clusterProfiler · GEO and TCGA data |
+| **NGS analysis** | read QC and trimming (FastQC, fastp) · alignment (HISAT2, STAR, BWA) · SAMtools · variant calling · ATAC-seq and ChIP-seq peak calling (MACS2, DiffBind) · single-cell RNA-seq (Seurat) |
+| **Structure-based drug design** | virtual screening · molecular docking (AutoDock Vina) · molecular dynamics (GROMACS) · trajectory analysis (RMSD, RMSF, Rg, SASA) · binding free energy (MM-PBSA) · PyMOL |
 | **Networks & systems biology** | NetworkX · igraph · STRING · Cytoscape · WGCNA |
 | **Machine learning** | scikit-learn · feature selection · model evaluation |
 | **Data & figures** | pandas · NumPy · SciPy · tidyverse · ggplot2 · ComplexHeatmap · matplotlib |
