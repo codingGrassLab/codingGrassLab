@@ -8,6 +8,15 @@ Shahjalal University of Science and Technology · Sylhet, Bangladesh
 
 ## Projects
 
+### [Alzheimer's Disease in 3D](https://github.com/codingGrassLab/alzheimer-3d) — from the whole brain to single proteins
+
+An interactive 3D page that moves through four scales: the brain, hippocampal tissue, the inside of
+a neuron, and molecules. A switch compares the healthy state with Alzheimer's disease at each one.
+The brain, the background neurons and the main proteins are drawn from open data, and the sources
+are linked on the page.
+
+**[Open the page](https://codinggrasslab.github.io/alzheimer-3d/)** · JavaScript · Three.js · MIT
+
 ### [HubLens](https://github.com/codingGrassLab/hublens) — hub genes from a STRING network, in your browser
 
 Upload a STRING export and get a ranked hub-gene table, a network figure and a consensus across
@@ -18,6 +27,15 @@ is fixed and printed, and tied genes are reported rather than quietly cut.
 **[Open the tool](https://codinggrasslab.github.io/hublens/)** · TypeScript · Python · R · MIT ·
 [`10.5281/zenodo.24572855`](https://doi.org/10.5281/zenodo.24572855)
 
+### [Borno](https://github.com/codingGrassLab/borno) — Bangla handwritten character recognition
+
+Reads one handwritten Bangla character out of 84: letters, digits and compound characters. The
+networks are written and trained from scratch in PyTorch and tested only on writers who were not in
+the training data: 96.2% top-1 accuracy on 24,828 characters from 299 unseen writers, with an
+ensemble of three networks. The demo runs a single network in your browser.
+
+**[Try the demo](https://codinggrasslab.github.io/borno/)** · Python · PyTorch · MIT
+
 ### [Reads to Results](https://github.com/codingGrassLab/reads-to-results) — learn RNA-seq on one real experiment
 
 A free course that goes from raw reads to differential expression and pathways on a single real
@@ -25,15 +43,6 @@ dataset, with Salmon, tximport and DESeq2 — the commands that actually run, an
 actually happen.
 
 **[Read it](https://codinggrasslab.github.io/reads-to-results/)** · MDX · MIT
-
-### [Alzheimer's Disease in 3D](https://github.com/codingGrassLab/alzheimer-3d) — from the whole brain to single proteins
-
-An interactive 3D page that moves through four scales: the brain, hippocampal tissue, the inside of
-a neuron, and molecules. A switch compares the healthy state with Alzheimer's disease at each one.
-The brain, the background neurons and the main proteins are drawn from open data, and the sources
-are linked on the page.
-
-**[Open the page](https://codinggrasslab.github.io/alzheimer-3d/)** · JavaScript · Three.js · MIT
 
 ### [GSE251911 RNA-seq reanalysis](https://github.com/codingGrassLab/GSE251911-RNAseq-Analysis)
 
