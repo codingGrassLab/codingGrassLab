@@ -26,6 +26,15 @@ actually happen.
 
 **[Read it](https://codinggrasslab.github.io/reads-to-results/)** · MDX · MIT
 
+### [Alzheimer's Disease in 3D](https://github.com/codingGrassLab/alzheimer-3d) — from the whole brain to single proteins
+
+An interactive 3D page that moves through four scales: the brain, hippocampal tissue, the inside of
+a neuron, and molecules. A switch compares the healthy state with Alzheimer's disease at each one.
+The brain, the background neurons and the main proteins are drawn from open data, and the sources
+are linked on the page.
+
+**[Open the page](https://codinggrasslab.github.io/alzheimer-3d/)** · JavaScript · Three.js · MIT
+
 ### [GSE251911 RNA-seq reanalysis](https://github.com/codingGrassLab/GSE251911-RNAseq-Analysis)
 
 A public GEO dataset reanalysed end to end: size-factor normalisation, a paired differential
