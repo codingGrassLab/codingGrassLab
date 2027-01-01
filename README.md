@@ -8,6 +8,15 @@ Shahjalal University of Science and Technology · Sylhet, Bangladesh
 
 ## Projects
 
+### [*Salmonella* Typhi in Bangladesh](https://github.com/codingGrassLab/typhi-bangladesh) — a genomic survey of 2,252 isolates
+
+Public genomes collected between 1984 and 2019, taken from raw reads to a phylogenetic tree,
+genotypes and antimicrobial resistance prediction. The genotypes match the published records of the
+Global Typhoid Genomics Consortium for all 2,252 isolates. Resistance is predicted from sequence,
+not measured in the laboratory.
+
+**[Explore the tree and map](https://microreact.org/project/ipsfDwq6kNCvuJWwgFNaBa-salmonella-typhi-in-bangladesh-2252-genomes-1984-2019)** · Shell · Python · MIT
+
 ### [Alzheimer's Disease in 3D](https://github.com/codingGrassLab/alzheimer-3d) — from the whole brain to single proteins
 
 An interactive 3D page that moves through four scales: the brain, hippocampal tissue, the inside of
